@@ -1,0 +1,8 @@
+# Archivos y carpetas que no deben subirse
+__pycache__/
+*.pyc
+*.log
+.env
+logs/
+output/
+models/
